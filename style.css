@@ -1,0 +1,108 @@
+*body{
+margin:0;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:linear-gradient(135deg,#ff5f9e,#8a2be2);
+font-family:Arial;
+overflow:hidden;
+}
+
+.container{
+text-align:center;
+color:white;
+padding:20px;
+}
+
+h1{
+font-size:42px;
+}
+
+.subtitle{
+font-size:20px;
+margin-bottom:30px;
+}
+
+#giftBox{
+font-size:120px;
+cursor:pointer;
+animation:jump 1s infinite;
+transition:0.5s;
+}
+
+.tap{
+font-size:18px;
+margin-top:10px;
+}
+
+#message{
+display:none;
+margin-top:30px;
+background:white;
+color:#ff1493;
+padding:20px;
+border-radius:20px;
+animation:fade 1s;
+}
+
+@keyframes jump{
+0%{transform:translateY(0);}
+50%{transform:translateY(-20px);}
+100%{transform:translateY(0);}
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:scale(.5);
+}
+to{
+opacity:1;
+transform:scale(1);
+}
+}
+.heart{
+    position:absolute;
+    bottom:-80px;
+    font-size:40px;
+    animation:floatHeart 8s linear infinite;
+    user-select:none;
+}
+
+.h1{left:5%;animation-delay:0s;}
+.h2{left:20%;animation-delay:2s;}
+.h3{left:35%;animation-delay:4s;}
+.h4{left:50%;animation-delay:1s;}
+.h5{left:65%;animation-delay:3s;}
+.h6{left:80%;animation-delay:5s;}
+.h7{left:92%;animation-delay:6s;}
+
+@keyframes floatHeart{
+    0%{
+        transform:translateY(0) scale(0.8);
+        opacity:0;
+    }
+    20%{
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-120vh) scale(1.4) rotate(360deg);
+        opacity:0;
+    }
+}
+#cake{
+    font-size:120px;
+    text-align:center;
+    margin-bottom:20px;
+    animation:bounce 1.5s infinite;
+}
+
+@keyframes bounce{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-15px);
+    }
+}
